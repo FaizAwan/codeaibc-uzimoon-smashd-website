@@ -1,2 +1,5 @@
-# codeaibc-uzimoon-smashd-website
-smashd-website by Uzair
+# smashd-website
+
+Built by **Uzair** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/uzimoon/smashd-website/
